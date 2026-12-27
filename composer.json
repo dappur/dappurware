@@ -1,4 +1,5 @@
 {
+    "abandoned": true,
     "name": "dappur/dappurware",
     "description": "Support package for the Dappur Framework",
     "keywords": ["dappur", "dappurware", "framework"],
